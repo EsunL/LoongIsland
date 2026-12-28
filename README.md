@@ -4,6 +4,16 @@
 
 > 说明：主应用与遥测监控使用 macOS 公开 API（AppKit / SwiftUI / IOKit `AppleSmartBattery` / CoreAudio / Carbon）；可选的「电池充电限制」特权 Helper 使用未公开的 `AppleSMC` 内核接口，**仅适合 GitHub 开源/本机自用，无法上架 Mac App Store**，未来 macOS 大版本升级可能改变 SMC 键名或行为。
 
+## 截图预览
+
+<p align="center">
+  <img src="assets/preview/notch-crest.png" width="520" alt="收起态灵动双光瞳" />
+</p>
+
+| 系统遥测与快捷开关（IP 已脱敏） | 电池健康与充电限制 |
+| :---: | :---: |
+| <img src="assets/preview/system-panel.png" width="380" alt="系统面板" /> | <img src="assets/preview/battery-panel.png" width="380" alt="电池健康与充电限制" /> |
+
 ## 核心功能
 
 - **刘海自适应 & 灵动双光瞳 / 粒子场**
