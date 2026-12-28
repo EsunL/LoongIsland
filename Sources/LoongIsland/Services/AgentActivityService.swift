@@ -44,6 +44,11 @@ final class AgentActivityService: ObservableObject {
             exactNames: ["doubaowork", "豆包工作", "doubao"]
         ),
         DevAppDescriptor(
+            name: "Trae",
+            bundleIds: ["cn.trae.app", "com.trae.app"],
+            exactNames: ["trae", "trae cn"]
+        ),
+        DevAppDescriptor(
             name: "Cursor",
             bundleIds: ["com.todesktop.230313mzl4w4u92"],
             exactNames: ["cursor"]
