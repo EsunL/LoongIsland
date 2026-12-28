@@ -24,7 +24,7 @@
 - **电池健康与充电限制（可选特权 Helper）**
   - 无 Root 降级：不安装 Helper 时，仍可完整查看电量、功率、健康度、循环次数与温度。
   - 安装 Helper 后支持：充电上限（`50%–100%`，默认 `80%`）、帆船模式滞回（`3%–10%`）、高于上限允许放电、睡眠保持限充、临时充满至 100%、冲突检测（AlDente / `batt`）、8 秒真实遥测校验与退出同步恢复默认充电。
-  - 安装 / 卸载（**不会修改 `sudoers`**）：
+  - 安装 / 卸载（**不会修改 `sudoers`**；更新 App 时请**先复制新版到 `/Applications/LoongIsland.app`，再执行安装脚本**，以免锁定到旧 App 的 `CDHash`）：
     ```bash
     sudo bash scripts/install_battery_helper.sh
     # 卸载并触发 SIGTERM 恢复默认充电：

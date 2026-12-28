@@ -534,7 +534,7 @@ struct IslandCrestView: View {
     }
 }
 
-// MARK: - Antigravity Particle Field (Port of EsunForge/src/components/antigravity-field.ts)
+// MARK: - Ambient Particle Field
 
 private final class AntigravityFieldEngine {
     struct Particle {
